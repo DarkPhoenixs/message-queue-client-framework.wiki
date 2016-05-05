@@ -1,5 +1,4 @@
 **User Guide**
-
 * [Download](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Download)
 * Documentation
   *  [configuration](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration)
@@ -9,3 +8,6 @@
   *  [producer & consumer factory](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Factory)
 
 **API Docs**
+* [1.2.2]()
+* [1.2.1]()
+* [1.2.0]()
