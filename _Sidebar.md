@@ -10,3 +10,5 @@
   *  [1.2.2](http://darkphoenixs.org/message-queue-client-framework/doc/v1.2.2/)
   *  [1.2.1](http://darkphoenixs.org/message-queue-client-framework/doc/v1.2.1/)
   *  [1.2.0](http://darkphoenixs.org/message-queue-client-framework/doc/v1.2.0/)
+  *  [1.1](http://darkphoenixs.org/message-queue-client-framework/doc/v1.1/)
+  *  [1.0](http://darkphoenixs.org/message-queue-client-framework/doc/v1.0/)
