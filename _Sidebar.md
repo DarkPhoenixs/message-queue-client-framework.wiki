@@ -1,7 +1,6 @@
 **User Guide**
 
 * [Download](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Download)
-
 * Documentation
   *  [configuration](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration)
   *  [producer](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Producer)
