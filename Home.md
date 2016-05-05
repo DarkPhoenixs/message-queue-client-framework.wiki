@@ -4,4 +4,4 @@
   Make it easy to use for developers to message queue.
   It also apply to from ActiveMQ migration to Kafka in your project.
 
-Quick start on User Guide →
+Quick start on User Guide 
