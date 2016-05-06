@@ -1,1 +1,1 @@
-Copyright © 2015-2016 Dark Phoenixs (Open-Source Organization). All Rights Reserved.
+Copyright © 2015-2016 Dark Phoenixs. All Rights Reserved.
