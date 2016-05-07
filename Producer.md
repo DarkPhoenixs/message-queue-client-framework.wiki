@@ -22,4 +22,4 @@ Kafka Producer config like this
 </bean>
 ```
 
-Other configs see the [Configuration wiki](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration).
+_Other configs see the [Configuration wiki](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration)._
