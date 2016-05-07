@@ -2,7 +2,9 @@
 
 ![image](http://darkphoenixs.org/message-queue-client-framework/uml/factory.png)
 
-Factory config with Spring
+Factory is for multiple `Producer` or `Consumer`, use the `producerKey` or `consumerKey` to get them. The `producerKey` default value is _TopicName_, the `consumerKey` is natrual key of your define, such as `messageType` from the MessageBean. 
+
+Factory config with Spring like this:
 
 ```xml
 <!-- Message Producer Factory -->
