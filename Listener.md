@@ -2,4 +2,22 @@
 
 ![image](http://darkphoenixs.org/message-queue-client-framework/uml/listener.png)
 
-Listener Config see the [Configuration wiki](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration).
+ActiveMQ Consumer Listener config like this
+
+```xml
+<!-- ActiveMQ Consumer Listener -->
+<bean id="consumerListener" class="org.darkphoenixs.activemq.listener.MessageConsumerListener">
+	<property name="consumer" ref="messageConsumer" />
+</bean>
+```
+
+Kafka Consumer Listener config like this
+
+```xml
+<!-- Kafka Consumer Listener -->
+<bean id="consumerListener" class="org.darkphoenixs.kafka.listener.MessageConsumerListener">
+	<property name="consumer" ref="messageConsumer" />
+</bean>
+```
+
+_Other configs see the [Configuration wiki](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration)._
