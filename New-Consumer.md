@@ -19,9 +19,9 @@ Use the new receiver pool, config like this
 ```
 `messageAdapter` : org.darkphoenixs.kafka.core.KafkaMessageAdapter.
 
-`config`         : the producer config file.
+`config`         : the consumer config file.
 
-`pros`           : the producer config properties(same as config).
+`pros`           : the consumer config properties(same as config).
 
 `model`          : MODEL_1 is one consumer per thread,  MODEL_2 is decouple consumption and processing.
 
