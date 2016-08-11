@@ -1,7 +1,7 @@
 **ActiveMQ config example with Spring**
  
- - [applicationContext-message.xm](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/activemq/applicationContext-message.xml)
- - [applicationContext-sender.xm](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/activemq/applicationContext-sender.xml)
+ - [applicationContext-message.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/activemq/applicationContext-message.xml)
+ - [applicationContext-sender.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/activemq/applicationContext-sender.xml)
  - [applicationContext-receiver.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/activemq/applicationContext-receiver.xml)
  - [mq.properties](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/activemq/mq.properties)
 
