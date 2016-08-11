@@ -1,0 +1,9 @@
+If you want to use the new producer [`KafkaProducer`](http://kafka.apache.org/090/javadoc/index.html?org/apache/kafka/clients/producer/KafkaProducer.html), config like this
+
+```xml
+<!-- Kafka New Sender Pool -->
+<bean id="messageSenderPool" class="org.darkphoenixs.kafka.pool.KafkaMessageNewSenderPool">
+	<property name="poolSize" value="10"/>
+	<property name="config" value="kafka/newproducer.properties"/>
+</bean>
+```
