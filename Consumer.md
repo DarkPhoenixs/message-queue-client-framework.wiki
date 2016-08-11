@@ -18,4 +18,4 @@ Kafka Consumer config like this
 </bean>
 ```
 
-_The config is consumer examples above, You can extends `AbstractConsumer` to program your consumer. Other configs see the [Configuration wiki](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration)._
+_The config is consumer examples above, You can extends `AbstractConsumer` to program your consumer. Other configs see the [Configuration wiki](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration-Examples)._
