@@ -2,8 +2,10 @@ If you want to use the new producer [`KafkaProducer`](http://kafka.apache.org/09
 
 ```xml
 <!-- Kafka New Sender Pool -->
-<bean id="messageSenderPool" class="org.darkphoenixs.kafka.pool.KafkaMessageNewSenderPool">
-	<property name="poolSize" value="10"/>
-	<property name="config" value="kafka/newproducer.properties"/>
+<bean id="messageSenderPool" class="org.darkphoenixs.kafka.pool.KafkaMessageNewSenderPool" 
+      init-method="init" destroy-method="destroy">
+    <property name="poolSize" value="10"/>
+    <property name="config" value="kafka/newproducer.properties"/>
 </bean>
 ```
+**Note**: `init-method` and `destroy-method` are required.
