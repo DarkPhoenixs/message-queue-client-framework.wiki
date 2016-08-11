@@ -8,7 +8,9 @@ Use the new sender pool, config like this
 <!-- Kafka New Sender Pool -->
 <bean id="messageSenderPool" class="org.darkphoenixs.kafka.pool.KafkaMessageNewSenderPool" 
       init-method="init" destroy-method="destroy">
+    <!-- producer config file -->
     <property name="config" value="kafka/newproducer.properties"/>
+    <!-- it doesn't matter -->
     <property name="poolSize" value="10"/>
 </bean>
 ```
