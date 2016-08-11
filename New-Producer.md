@@ -17,9 +17,9 @@ Use the new sender pool, config like this
 
 `config`   : the producer config file.
 
-`poolSize` : deprecated.
-
 `pros`     : the producer config properties(same as `config`).
+
+`poolSize` : deprecated(the producer is singleton).
 
 **Note**: `init-method` and `destroy-method` are required.
 
