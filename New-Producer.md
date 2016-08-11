@@ -14,4 +14,10 @@ Use the new sender pool, config like this
     <property name="poolSize" value="10"/>
 </bean>
 ```
+
+`config`   : the producer config file.
+
+`poolSize` : deprecated.
+
 **Note**: `init-method` and `destroy-method` are required.
+
