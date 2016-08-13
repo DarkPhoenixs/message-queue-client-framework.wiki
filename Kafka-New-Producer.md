@@ -1,4 +1,4 @@
-If you want to use the kafka new producer api [`KafkaProducer`](http://kafka.apache.org/090/javadoc/index.html?org/apache/kafka/clients/producer/KafkaProducer.html)
+If you want to use the kafka new producer api [`KafkaProducer`](http://kafka.apache.org/090/javadoc/index.html?org/apache/kafka/clients/producer/KafkaProducer.html), since kafka 0.8.2.0.
 
      * The producer is thread safe and sharing a single producer instance
      * across threads will generally be faster than having multiple instances.
