@@ -1,4 +1,4 @@
-If you want to use the kafka new consumer api [KafkaConsumer](http://kafka.apache.org/090/javadoc/index.html?org/apache/kafka/clients/consumer/KafkaConsumer.html)
+If you want to use the kafka new consumer api [KafkaConsumer](http://kafka.apache.org/090/javadoc/index.html?org/apache/kafka/clients/consumer/KafkaConsumer.html), since kafka 0.9.0.0.
 
      * The consumer is not thread-safe. 
      * The consumer maintains TCP connections to the necessary brokers to fetch data. 
