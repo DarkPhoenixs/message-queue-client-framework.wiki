@@ -31,11 +31,11 @@ Use the new receiver pool, config like this
 
 `commit`         : AUTO_COMMIT or SYNC_COMMIT or ASYNC_COMMIT.
 
-`poolSize`       : The size is the consumer thread pool size.
+`poolSize`       : the size is the consumer thread pool size.
 
-`handleMultiple` : How many multiple is the consumer thread pool size, MODEL_2 to take effect.
+`handleMultiple` : how many multiple is the consumer thread pool size, MODEL_2 to take effect.
 
-`retryCount`     : The retry count for fault-tolerant, When model is MODEL_1 & batch is NON_BATCH & commit is SYNC_COMMIT/ASYNC_COMMIT to take effect.
+`retryCount`     : the retry count for fault-tolerant, MODEL_1 & NON_BATCH & SYNC_COMMIT/ASYNC_COMMIT to take effect.
 
 
 **Note**: `init-method` and `destroy-method` are required.
