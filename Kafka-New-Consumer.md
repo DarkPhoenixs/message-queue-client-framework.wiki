@@ -15,6 +15,8 @@ Use the new receiver pool, config like this
     <property name="config" value="kafka/newconsumer.properties"/>
     <property name="poolSize" value="10"/>
     <property name="model" value="MODEL_1"/>
+    <property name="batch" value="NON_BATCH"/>
+    <property name="commit" value="AUTO_COMMIT"/>
 </bean>
 ```
 `messageAdapter` : org.darkphoenixs.kafka.core.KafkaMessageAdapter.
@@ -25,7 +27,16 @@ Use the new receiver pool, config like this
 
 `model`          : MODEL_1 is one consumer per thread,  MODEL_2 is decouple consumption and processing.
 
-`poolSize`       : When MODEL is MODEL_1, the size is the consumer thread pool size. When MODEL is MODEL_2, the size is the handle thread pool size, the consumer thread pool size as same as the topic partition number.
+`batch`          : BATCH or NON_BATCH message processing.
+
+`commit`         : AUTO_COMMIT or SYNC_COMMIT or ASYNC_COMMIT.
+
+`poolSize`       : The size is the consumer thread pool size.
+
+`handleMultiple` : How many multiple is the consumer thread pool size, MODEL_2 to take effect.
+
+`retryCount`     : The retry count for fault-tolerant, When model is MODEL_1 & batch is NON_BATCH & commit is SYNC_COMMIT/ASYNC_COMMIT to take effect.
+
 
 **Note**: `init-method` and `destroy-method` are required.
 
