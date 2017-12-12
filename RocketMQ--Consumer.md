@@ -1,4 +1,4 @@
-RocketMQ DefaultMQPushConsumer, config like this
+RocketMQ DefaultMQPushConsumer, config with Spring like this
 
 ```xml
 <!-- RocketMQ DefaultMQPushConsumer-->
