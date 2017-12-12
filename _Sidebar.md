@@ -8,8 +8,8 @@
   *  [producer & consumer factory](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Factory)
   *  [kafka new producer](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Kafka-New-Producer)
   *  [kafka new consumer](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Kafka-New-Consumer)
-  *  [rocketMQ producer](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/RocketMQ-Producer)
-  *  [rocketMQ consumer](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/RocketMQ-Consumer)
+  *  [rocketmq producer](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/RocketMQ-Producer)
+  *  [rocketmq consumer](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/RocketMQ-Consumer)
 * API Docs
   *  [1.4.3 (latest)](http://darkphoenixs.org/message-queue-client-framework/doc/v1.4.3/)
   *  [1.4.0 (support kafka 0.9.x)](http://darkphoenixs.org/message-queue-client-framework/doc/v1.4.0/)
