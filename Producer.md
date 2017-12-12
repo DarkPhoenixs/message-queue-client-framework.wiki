@@ -22,4 +22,15 @@ Kafka Producer config like this
 </bean>
 ```
 
+RocketMQ Producer config like this
+
+```xml
+<!-- RocketMQ Message Producer -->
+<bean id="messageTemplate" class="org.darkphoenixs.rocketmq.producer.MessageProducer">
+        <property name="topic" value="QUEUE_TEST"/>
+        <property name="messageEncoder" ref="messageEncoder"/>
+        <property name="defaultMQProducer" ref="defaultMQProducer"/>
+</bean>
+```
+
 _Other configs see the [Configuration wiki](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration-Examples)._
