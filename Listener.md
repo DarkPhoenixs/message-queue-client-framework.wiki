@@ -15,7 +15,16 @@ Kafka Consumer Listener config like this
 
 ```xml
 <!-- Kafka Consumer Listener -->
-<bean id="consumerListener" class="org.darkphoenixs.kafka.listener.MessageConsumerListener">
+<bean id="consumerListener" class="org.darkphoenixs.kafka.listener.KafkaMessageConsumerListener">
+	<property name="consumer" ref="messageConsumer" />
+</bean>
+```
+
+RocketMQ Consumer Listener config like this
+
+```xml
+<!-- RocketMQ Consumer Listener -->
+<bean id="consumerListener" class="org.darkphoenixs.rocketmq.listener.RocketmqMessageConsumerListener">
 	<property name="consumer" ref="messageConsumer" />
 </bean>
 ```
