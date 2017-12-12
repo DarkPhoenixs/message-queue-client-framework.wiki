@@ -21,6 +21,4 @@ RocketMQ TransactionMQProducer, config like this
 </bean>
 ```
 
-
-
 _Other config see [Apache RocketMQ](http://rocketmq.apache.org/)._
