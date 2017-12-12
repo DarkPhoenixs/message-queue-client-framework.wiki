@@ -11,3 +11,7 @@
  - [applicationContext-consumer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/kafka/applicationContext-consumer.xml)
  - [producer.properties](https://github.com/DarkPhoenixs/message-queue-client-framework/blob/master/src/test/resources/kafka/producer.properties)
  - [consumer.properties](https://github.com/DarkPhoenixs/message-queue-client-framework/blob/master/src/test/resources/kafka/consumer.properties)
+
+**RocketMQ config example with Spring**
+- [applicationContext-producer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/rocketmq/applicationContext-producer.xml)
+ - [applicationContext-consumer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/rocketmq/applicationContext-consumer.xml)
