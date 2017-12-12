@@ -6,9 +6,7 @@ RocketMQ DefaultMQPushConsumer, config like this
           destroy-method="shutdown">
         <property name="consumerGroup" value="conspringtest"/> <!-- Your consumer id -->
         <property name="namesrvAddr" value="localhost:9876"/> <!-- Your name server address -->
-        <property name="messageListener"> 
-            <bean factory-bean="messageListener" factory-method="getMessageListener"/> <!-- Your message listener -->
-        </property>
+        <property name="messageListener" ref="messageListener"/> <!-- Your message listener -->
         <property name="subscription">
             <map>
                 <entry key="QUEUE_TEST"> <!-- topic name -->
