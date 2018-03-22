@@ -35,7 +35,7 @@ Use the new receiver pool, config like this
 
 `handleMultiple` : how many multiple is the consumer thread pool size, MODEL_2 to take effect.
 
-`retryCount`     : the retry count for fault-tolerant, MODEL_1 & NON_BATCH & SYNC_COMMIT/ASYNC_COMMIT to take effect.
+`retryCount`     : the retry count for fault-tolerant, NON_BATCH to take effect.
 
 
 **Note**: `init-method` and `destroy-method` are required.
