@@ -1,17 +1,14 @@
 **ActiveMQ config example with Spring**
  
- - [applicationContext-message.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/activemq/applicationContext-message.xml)
- - [applicationContext-sender.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/activemq/applicationContext-sender.xml)
- - [applicationContext-receiver.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/activemq/applicationContext-receiver.xml)
- - [mq.properties](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/activemq/mq.properties)
+ - [applicationContext-activemq-producer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/compatible/applicationContext-activemq-producer.xml)
+ - [applicationContext-activemq-consumer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/compatible/applicationContext-activemq-consumer.xml)
 
 **Kafka config example with Spring**
  
- - [applicationContext-producer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/kafka/applicationContext-producer.xml)
- - [applicationContext-consumer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/kafka/applicationContext-consumer.xml)
- - [producer.properties](https://github.com/DarkPhoenixs/message-queue-client-framework/blob/master/src/test/resources/kafka/producer.properties)
- - [consumer.properties](https://github.com/DarkPhoenixs/message-queue-client-framework/blob/master/src/test/resources/kafka/consumer.properties)
+ - [applicationContext-kafka-producer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/compatible/applicationContext-kafka-producer.xml)
+ - [applicationContext-kafka-consumer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/compatible/applicationContext-kafka-consumer.xml)
 
 **RocketMQ config example with Spring**
-- [applicationContext-producer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/rocketmq/applicationContext-producer.xml)
- - [applicationContext-consumer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/rocketmq/applicationContext-consumer.xml)
+
+ - [applicationContext-rocketmq-producer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/compatible/applicationContext-rocketmq-producer.xml)
+ - [applicationContext-rocketmq-consumer.xml](https://github.com/darkphoenixs/message-queue-client-framework/blob/master/src/test/resources/compatible/applicationContext-rocketmq-consumer.xml)
