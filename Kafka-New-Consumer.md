@@ -10,7 +10,7 @@ Use the new receiver pool, config like this
 <!-- Kafka New Receiver Pool -->
 <bean id="messageReceiverPool" class="org.darkphoenixs.kafka.pool.KafkaMessageNewReceiverPool"
       init-method="init" destroy-method="destroy">
-    <!-- Kafka New Receiver Pool -->
+    <property name="destination" ref="destination"/>
     <property name="messageAdapter" ref="messageAdapter"/>
     <property name="config" value="kafka/newconsumer.properties"/>
     <property name="poolSize" value="10"/>
@@ -19,6 +19,8 @@ Use the new receiver pool, config like this
     <property name="commit" value="AUTO_COMMIT"/>
 </bean>
 ```
+`destination`    : org.darkphoenixs.kafka.core.KafkaDestination(Topic Name).
+
 `messageAdapter` : org.darkphoenixs.kafka.core.KafkaMessageAdapter.
 
 `config`         : the consumer config file.
@@ -36,7 +38,6 @@ Use the new receiver pool, config like this
 `handleMultiple` : how many multiple is the consumer thread pool size, MODEL_2 to take effect.
 
 `retryCount`     : the retry count for fault-tolerant, NON_BATCH to take effect.
-
 
 **Note**: `init-method` and `destroy-method` are required.
 
