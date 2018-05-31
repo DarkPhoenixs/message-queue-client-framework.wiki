@@ -7,7 +7,7 @@ Consumer Listener config like this
         <property name="messageDecoder" ref="messageDecoder"/>
         <property name="model" value="MODEL_1"/>
         <property name="batch" value="NON_BATCH"/>
-        <property name="type" value="KAFKA"/>
+        <property name="type" value="KAFKA"/> <!-- must be last set -->
 </bean>
 ```
 `consumerAdapter` : extends org.darkphoenixs.mq.consumer.MQConsumerAdapter.
