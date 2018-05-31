@@ -1,3 +1,47 @@
+**MQProducerDemo**
+```java
+public class MQProducerDemo extends MQProducerAdapter<String> {
+
+    @Override
+    protected String doSend(String message) throws MQException {
+        return message;
+    }
+}
+```
+
+**MQMessageEncoderDemo**
+```java
+public class MQMessageEncoderDemo implements MQMessageEncoder<String> {
+
+    @Override
+    public byte[] encode(String message) throws MQException {
+        return message.getBytes();
+    }
+}
+```
+
+**MQConsumerDemo**
+```java
+public class MQConsumerDemo extends MQConsumerAdapter<String> {
+
+    @Override
+    protected void doReceive(String message) throws MQException {
+        System.out.println(message);
+    }
+}
+```
+
+**MQMessageDecoderDemo**
+```java
+public class MQMessageDecoderDemo implements MQMessageDecoder<String> {
+
+    @Override
+    public String decode(byte[] bytes) throws MQException {
+        return new String(bytes);
+    }
+}
+```
+
 **Demo code example**
 
  - [MQProducerDemo.java](https://github.com/DarkPhoenixs/message-queue-client-framework/blob/master/src/test/java/org/darkphoenixs/compatible/MQProducerDemo.java)
