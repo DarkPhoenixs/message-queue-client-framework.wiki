@@ -1,36 +1,35 @@
-**Producer UML Design**
-
-![image](http://darkphoenixs.org/message-queue-client-framework/uml/producer.png)
-
-ActiveMQ Producer config like this
+Producer config like this
 
 ```xml
-<!-- ActiveMQ Message Producer -->
-<bean id="messageProducer" class="org.darkphoenixs.activemq.producer.MessageProducer">
-	<property name="jmsTemplate" ref="jmsTemplate" />
-	<property name="destination" ref="sendDestination" />
-</bean>
-```
-
-Kafka Producer config like this
-
-```xml
-<!-- Kafka Message Producer -->
-<bean id="messageProducer" class="org.darkphoenixs.kafka.producer.MessageProducer">
-	<property name="messageTemplate" ref="messageTemplate" />
-	<property name="destination" ref="destination" />
-</bean>
-```
-
-RocketMQ Producer config like this
-
-```xml
-<!-- RocketMQ Message Producer -->
-<bean id="messageTemplate" class="org.darkphoenixs.rocketmq.producer.MessageProducer">
-        <property name="topic" value="QUEUE_TEST"/>
+<!-- Message Producer -->
+<bean id="messageProducer" class="org.darkphoenixs.compatible.MQProducerDemo">
+        <property name="topic" value="TOPIC_NAME"/>
         <property name="messageEncoder" ref="messageEncoder"/>
-        <property name="defaultMQProducer" ref="defaultMQProducer"/>
+        <property name="activemqTemplate" ref="activemqTemplate"/>
+        <property name="activemqDestination" ref="activemqDestination"/>
+        <property name="rocketmqDefaultProducer" ref="rocketmqDefaultProducer"/>
+        <property name="rocketmqTransactionProducer" ref="rocketmqTransactionProducer"/>
+        <property name="kafkaMessageSenderPool" ref="kafkaMessageSenderPool"/>
+        <property name="type" value="KAFKA or ACTIVEMQ or ROCKETMQ"/>
 </bean>
 ```
+
+`messageEncoder`        : implements org.darkphoenixs.mq.codec.MQMessageEncoder.
+
+`kafkaMessageSenderPool`: implements org.darkphoenixs.kafka.pool.MessageSenderPool.
+
+`activemqTemplate`   : org.springframework.jms.core.JmsTemplate.
+
+`activemqDestination`: ActiveMQTopic or ActiveMQQueue.
+
+`rocketmqDefaultProducer`    : org.apache.rocketmq.client.producer.DefaultMQProducer.
+
+`rocketmqTransactionProducer`: org.apache.rocketmq.client.producer.TransactionMQProducer.
+
+`topic` : Topic name.
+
+`type`  : KAFKA or ACTIVEMQ or ROCKETMQ.
+
+**Note**: `type` must be last set !
 
 _Other configs see the [Configuration wiki](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration-Examples)._
