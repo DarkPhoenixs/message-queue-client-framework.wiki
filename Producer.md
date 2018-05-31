@@ -10,23 +10,24 @@ Producer config like this
         <property name="rocketmqDefaultProducer" ref="rocketmqDefaultProducer"/>
         <property name="rocketmqTransactionProducer" ref="rocketmqTransactionProducer"/>
         <property name="kafkaMessageSenderPool" ref="kafkaMessageSenderPool"/>
+        <!-- type must be last set -->
         <property name="type" value="KAFKA or ACTIVEMQ or ROCKETMQ"/>
 </bean>
 ```
 
-`messageEncoder`        : implements org.darkphoenixs.mq.codec.MQMessageEncoder.
+`messageEncoder`        : implements org.darkphoenixs.mq.codec.MQMessageEncoder. (KAFKA or ROCKETMQ)
 
-`kafkaMessageSenderPool`: implements org.darkphoenixs.kafka.pool.MessageSenderPool.
+`kafkaMessageSenderPool`: implements org.darkphoenixs.kafka.pool.MessageSenderPool. (only KAFKA)
 
-`activemqTemplate`   : org.springframework.jms.core.JmsTemplate.
+`activemqTemplate`   : org.springframework.jms.core.JmsTemplate. (only ACTIVEMQ)
 
-`activemqDestination`: ActiveMQTopic or ActiveMQQueue.
+`activemqDestination`: ActiveMQTopic or ActiveMQQueue. (only ACTIVEMQ)
 
-`rocketmqDefaultProducer`    : org.apache.rocketmq.client.producer.DefaultMQProducer.
+`rocketmqDefaultProducer`    : org.apache.rocketmq.client.producer.DefaultMQProducer. (only ROCKETMQ)
 
-`rocketmqTransactionProducer`: org.apache.rocketmq.client.producer.TransactionMQProducer.
+`rocketmqTransactionProducer`: org.apache.rocketmq.client.producer.TransactionMQProducer. (only ROCKETMQ)
 
-`topic` : Topic name.
+`topic` : Topic name. (KAFKA or ROCKETMQ)
 
 `type`  : KAFKA or ACTIVEMQ or ROCKETMQ.
 
