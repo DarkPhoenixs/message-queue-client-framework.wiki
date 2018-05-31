@@ -1,7 +1,3 @@
-**Factory UML Design**
-
-![image](http://darkphoenixs.org/message-queue-client-framework/uml/factory.png)
-
 Factory is for multiple `Producer` or `Consumer`, use the `producerKey` or `consumerKey` to get them. The `producerKey` default value is _TopicName_, the `consumerKey` is natural key of your define, such as `messageType` from the _MessageBean_. Factory config with Spring like this.
 
 ```xml
