@@ -2,7 +2,7 @@ ActiveMQ Consumer Listener config like this
 
 ```xml
     <!-- ActiveMQ Consumer Listener -->
-    <bean id="consumerListener" class="org.darkphoenixs.mq.listener.MQMessageListenerAdapter">
+    <bean id="messageListener" class="org.darkphoenixs.mq.listener.MQMessageListenerAdapter">
         <property name="consumerAdapter" ref="messageConsumer"/>
         <property name="type" value="ACTIVEMQ"/>
     </bean>
