@@ -8,4 +8,7 @@ Consumer config like this
 </bean>
 ```
 
+`consumerKey` : the consumer key. (Optional for ConsumerFactory)
+
+
 _The config is consumer examples above, You can extends `MQConsumerAdapter` to program your consumer. Other configs see the [Configuration wiki](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration-Examples)._
