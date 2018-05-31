@@ -42,6 +42,41 @@ public class MQMessageDecoderDemo implements MQMessageDecoder<String> {
 }
 ```
 
+**MQProducerMain** start after *MQConsumerMain*
+```java
+@RunWith(SpringJUnit4ClassRunner.class)
+@ContextConfiguration({"classpath*:/compatible/applicationContext-{type}-producer.xml"})
+public class MQProducerMain {
+
+    @Autowired
+    private MQProducerDemo mqProducerDemo;
+
+    @Test
+    public void test() throws Exception {
+
+        for (int i = 0; i < 10; i++)
+
+            mqProducerDemo.send("Test Message " + i);
+
+        Thread.sleep(5000);
+    }
+}
+```
+
+**MQConsumerMain** start before *MQProducerMain*
+```java
+@RunWith(SpringJUnit4ClassRunner.class)
+@ContextConfiguration({"classpath*:/compatible/applicationContext-{type}-consumer.xml"})
+public class MQConsumerMain {
+
+    @Test
+    public void test() throws Exception {
+
+        Thread.sleep(50000);
+    }
+}
+```
+
 **Demo code example**
 
  - [MQProducerDemo.java](https://github.com/DarkPhoenixs/message-queue-client-framework/blob/master/src/test/java/org/darkphoenixs/compatible/MQProducerDemo.java)
