@@ -10,13 +10,13 @@ Consumer Listener config like this
         <property name="type" value="KAFKA"/> <!-- must be last set -->
 </bean>
 ```
-`consumerAdapter` : extends org.darkphoenixs.mq.consumer.MQConsumerAdapter.
+`consumerAdapter` : extends org.darkphoenixs.mq.consumer.MQConsumerAdapter. (Any type)
 
-`messageDecoder`  : implements org.darkphoenixs.mq.codec.MQMessageDecoder.
+`messageDecoder`  : implements org.darkphoenixs.mq.codec.MQMessageDecoder. (KAFKA or ROCKETMQ)
 
-`model`          : MODEL_1 is one consumer per thread,  MODEL_2 is decouple consumption and processing.
+`model`          : MODEL_1 is one consumer per thread,  MODEL_2 is decouple consumption and processing. (KAFKA or ROCKETMQ)
 
-`batch`          : BATCH or NON_BATCH message processing.
+`batch`          : BATCH or NON_BATCH message processing. (KAFKA or ROCKETMQ)
 
 `type`           : KAFKA or ACTIVEMQ or ROCKETMQ.
 
