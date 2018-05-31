@@ -20,6 +20,6 @@ Consumer Listener config like this
 
 `type`           : KAFKA or ACTIVEMQ or ROCKETMQ.
 
-**Note**: `type` must be last set!
+**Note**: `type` must be last set !
 
 _Other configs see the [Configuration wiki](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/Configuration-Examples)._
