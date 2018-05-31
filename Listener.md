@@ -1,32 +1,13 @@
-ActiveMQ Consumer Listener config like this
+Consumer Listener config like this
 
 ```xml
-    <!-- ActiveMQ Consumer Listener -->
+    <!-- Consumer Listener -->
     <bean id="messageListener" class="org.darkphoenixs.mq.listener.MQMessageListenerAdapter">
-        <property name="consumerAdapter" ref="messageConsumer"/>
-        <property name="type" value="ACTIVEMQ"/>
-    </bean>
-```
-
-Kafka Consumer Listener config like this
-
-```xml
-    <!-- Kafka Consumer Listener -->
-    <bean id="messageListener" class="org.darkphoenixs.mq.listener.MQMessageListenerAdapter">
-        <property name="consumerAdapter" ref="messageConsumer"/>
-        <property name="messageDecoder" ref="messageDecoder"/>
-        <property name="type" value="KAFKA"/>
-    </bean>
-```
-
-RocketMQ Consumer Listener config like this
-
-```xml
-    <!-- RocketMQ Consumer Listener -->
-    <bean id="messageListener" class="org.darkphoenixs.mq.listener.MQMessageListenerAdapter">
-        <property name="consumerAdapter" ref="messageConsumer"/>
-        <property name="messageDecoder" ref="messageDecoder"/>
-        <property name="type" value="ROCKETMQ"/>
+        <property name="consumerAdapter" ref="Your message consumer"/>
+        <property name="messageDecoder" ref="Your message decoder"/>
+        <property name="model" value="MODEL_1 or MODEL_2"/>
+        <property name="batch" value="BATCH or NON_BATCH"/>
+        <property name="type" value="ACTIVEMQ or KAFKA or ROCKETMQ"/>
     </bean>
 ```
 
