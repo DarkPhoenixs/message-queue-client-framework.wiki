@@ -21,7 +21,7 @@ Producer config like this
 
 `activemqTemplate`   : org.springframework.jms.core.JmsTemplate. (only ACTIVEMQ)
 
-`activemqDestination`: ActiveMQTopic or ActiveMQQueue. (only ACTIVEMQ)
+`activemqDestination`: destination name ActiveMQTopic or ActiveMQQueue. (only ACTIVEMQ)
 
 `rocketmqDefaultProducer`    : org.apache.rocketmq.client.producer.DefaultMQProducer. (only ROCKETMQ)
 
