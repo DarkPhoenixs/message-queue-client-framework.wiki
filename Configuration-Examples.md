@@ -11,7 +11,7 @@ public class MQProducerDemo extends MQProducerAdapter<String> {
 
 **MQMessageEncoderDemo**
 ```java
-public class MQMessageEncoderDemo implements MQMessageEncoder<String> {
+public class MQMessageEncoderDemo implements MQMessageEncoderAdapter<String> {
 
     @Override
     public byte[] encode(String message) throws MQException {
@@ -33,7 +33,7 @@ public class MQConsumerDemo extends MQConsumerAdapter<String> {
 
 **MQMessageDecoderDemo**
 ```java
-public class MQMessageDecoderDemo implements MQMessageDecoder<String> {
+public class MQMessageDecoderDemo implements MQMessageDecoderAdapter<String> {
 
     @Override
     public String decode(byte[] bytes) throws MQException {
