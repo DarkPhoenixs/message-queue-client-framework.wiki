@@ -11,6 +11,7 @@
   *  [rocketmq producer](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/RocketMQ-Producer)
   *  [rocketmq consumer](https://github.com/DarkPhoenixs/message-queue-client-framework/wiki/RocketMQ-Consumer)
 * API Docs
+  *  [1.5.11 (latest)](http://darkphoenixs.org/message-queue-client-framework/doc/v1.5.11/)
   *  [1.5.3 (recommend compatible)](http://darkphoenixs.org/message-queue-client-framework/doc/v1.5.3/)
   *  [1.5.0 (support rocketmq)](http://darkphoenixs.org/message-queue-client-framework/doc/v1.5.0/)
   *  [1.4.3](http://darkphoenixs.org/message-queue-client-framework/doc/v1.4.3/)
