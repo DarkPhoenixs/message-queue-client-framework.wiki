@@ -1,4 +1,4 @@
-Latest release API documentation is available at [apidocs](http://darkphoenixs.org/message-queue-client-framework/doc/latest/).
+Latest release API documentation is available at [apidocs](https://javadoc.io/doc/org.darkphoenixs/messagequeue-framework/latest/).
 
 * [release v1.5.11](http://darkphoenixs.org/message-queue-client-framework/doc/v1.5.11/)
 * [release v1.5.3](http://darkphoenixs.org/message-queue-client-framework/doc/v1.5.3/)
